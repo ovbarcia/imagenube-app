@@ -1,0 +1,48 @@
+name: imagenube_app
+description: >
+  App de ejemplo en Flutter para gestión de imágenes en local y en la nube.
+  Permite seleccionar/tomar una foto, mostrarla, y subirla/descargarla
+  desde Supabase Storage (la nube).
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Ícono por defecto de Flutter (opcional, se puede quitar)
+  cupertino_icons: ^1.0.6
+
+  # Permite abrir la cámara o la galería del dispositivo para elegir una imagen
+  image_picker: ^1.1.2
+
+  # Inicializa la conexión con el proyecto de Supabase y da acceso
+  # a Supabase Storage (subir/descargar archivos) sin necesitar tarjeta
+  # de crédito en el plan gratuito.
+  supabase_flutter: ^2.8.0
+
+  # Utilidad para manejar rutas de archivos locales
+  path: ^1.9.0
+
+  # Da acceso a carpetas locales del dispositivo (para guardar
+  # las imágenes descargadas de la nube)
+  path_provider: ^2.1.4
+
+  # Utilidad para pedir/verificar permisos de cámara y almacenamiento
+  permission_handler: ^11.3.1
+
+  # Guarda imágenes en la Galería/Fotos del sistema (visible en la app
+  # de Galería del teléfono), a diferencia de guardar solo en la carpeta
+  # privada de la app.
+  gal: ^2.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
